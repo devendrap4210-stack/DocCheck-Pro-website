@@ -1,0 +1,565 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DocCheck Pro - AI-Powered Certificate Verification</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container">
+            <div class="nav-wrapper">
+                <div class="logo">
+                    <i class="fas fa-certificate"></i>
+                    <span>DocCheck Pro</span>
+                </div>
+                <ul class="nav-menu">
+                    <li><a href="#features">Features</a></li>
+                    <li><a href="#how-it-works">How It Works</a></li>
+                    <li><a href="#benefits">Benefits</a></li>
+                    <li><a href="#pricing">Pricing</a></li>
+                    <li><a href="#testimonials">Testimonials</a></li>
+                </ul>
+                <button class="nav-toggle">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero-gradient"></div>
+        <div class="container">
+            <div class="hero-content">
+                <h1 class="hero-title">Verify Certificates Instantly with AI</h1>
+                <p class="hero-subtitle">Detect fake certificates and hire with confidence using smart verification technology.</p>
+                <div class="hero-buttons">
+                    <button class="btn btn-primary" id="verifyBtn">
+                        <i class="fas fa-check-circle"></i> Verify Now
+                    </button>
+                    <button class="btn btn-secondary">
+                        <i class="fas fa-calendar"></i> Request Demo
+                    </button>
+                </div>
+                <div class="hero-stats">
+                    <div class="stat">
+                        <h3>10M+</h3>
+                        <p>Certificates Verified</p>
+                    </div>
+                    <div class="stat">
+                        <h3>99.8%</h3>
+                        <p>Accuracy Rate</p>
+                    </div>
+                    <div class="stat">
+                        <h3>500+</h3>
+                        <p>Companies Trust Us</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section class="features" id="features">
+        <div class="container">
+            <h2 class="section-title">Powerful Features</h2>
+            <p class="section-subtitle">Everything you need to verify certificates with confidence</p>
+            
+            <div class="features-grid">
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-brain"></i>
+                    </div>
+                    <h3>AI-Based Fraud Detection</h3>
+                    <p>Advanced machine learning algorithms detect anomalies and identify forged certificates in seconds.</p>
+                </div>
+
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-qrcode"></i>
+                    </div>
+                    <h3>QR Code & ID Verification</h3>
+                    <p>Scan QR codes and validate certificate IDs against official institution databases.</p>
+                </div>
+
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-bolt"></i>
+                    </div>
+                    <h3>Instant Verification Reports</h3>
+                    <p>Get detailed reports with confidence scores and detailed analysis in real-time.</p>
+                </div>
+
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-layer-group"></i>
+                    </div>
+                    <h3>Bulk Verification</h3>
+                    <p>Verify hundreds of certificates at once for enterprise hiring and onboarding processes.</p>
+                </div>
+
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-plug"></i>
+                    </div>
+                    <h3>API Integration</h3>
+                    <p>Seamlessly integrate with your existing HR systems and workflows via our REST API.</p>
+                </div>
+
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-shield-alt"></i>
+                    </div>
+                    <h3>Bank-Level Security</h3>
+                    <p>Your data is encrypted and protected with enterprise-grade security protocols.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- How It Works Section -->
+    <section class="how-it-works" id="how-it-works">
+        <div class="container">
+            <h2 class="section-title">How It Works</h2>
+            <p class="section-subtitle">Four simple steps to verify any certificate</p>
+
+            <div class="steps-grid">
+                <div class="step-card">
+                    <div class="step-number">1</div>
+                    <h3>Upload Certificate</h3>
+                    <p>Upload your certificate in any format (PDF, JPG, PNG) via our intuitive interface or scan with QR code.</p>
+                    <div class="step-icon">
+                        <i class="fas fa-cloud-upload-alt"></i>
+                    </div>
+                </div>
+
+                <div class="step-arrow">
+                    <i class="fas fa-arrow-right"></i>
+                </div>
+
+                <div class="step-card">
+                    <div class="step-number">2</div>
+                    <h3>AI Analysis</h3>
+                    <p>Our AI engine extracts all details, verifies metadata, and cross-references institutional databases.</p>
+                    <div class="step-icon">
+                        <i class="fas fa-microscope"></i>
+                    </div>
+                </div>
+
+                <div class="step-arrow">
+                    <i class="fas fa-arrow-right"></i>
+                </div>
+
+                <div class="step-card">
+                    <div class="step-number">3</div>
+                    <h3>Authenticity Check</h3>
+                    <p>System verifies certificate authenticity against official records and validates digital signatures.</p>
+                    <div class="step-icon">
+                        <i class="fas fa-check-double"></i>
+                    </div>
+                </div>
+
+                <div class="step-arrow">
+                    <i class="fas fa-arrow-right"></i>
+                </div>
+
+                <div class="step-card">
+                    <div class="step-number">4</div>
+                    <h3>Get Report</h3>
+                    <p>Receive a comprehensive report with confidence score, detailed analysis, and verification status.</p>
+                    <div class="step-icon">
+                        <i class="fas fa-file-alt"></i>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Verification Demo Section -->
+    <section class="verification-demo">
+        <div class="container">
+            <h2 class="section-title">Try Verification Now</h2>
+            <p class="section-subtitle">Upload a certificate to see our verification technology in action</p>
+
+            <div class="verification-container">
+                <div class="upload-section">
+                    <div class="upload-box" id="uploadBox">
+                        <i class="fas fa-cloud-upload-alt"></i>
+                        <h3>Drop your certificate here</h3>
+                        <p>or <span class="upload-link">browse files</span></p>
+                        <input type="file" id="fileInput" hidden accept=".pdf,.jpg,.jpeg,.png">
+                    </div>
+                </div>
+
+                <div class="result-section" id="resultSection" style="display: none;">
+                    <div class="result-card verified">
+                        <div class="result-header">
+                            <i class="fas fa-check-circle"></i>
+                            <span id="resultStatus">VERIFIED</span>
+                        </div>
+                        <div class="result-details">
+                            <div class="result-item">
+                                <label>Confidence Score</label>
+                                <div class="confidence-bar">
+                                    <div class="confidence-fill" id="confidenceFill"></div>
+                                </div>
+                                <span id="confidenceScore">98%</span>
+                            </div>
+                            <div class="result-item">
+                                <label>Certificate Details</label>
+                                <p id="certDetails">Certificate data will appear here</p>
+                            </div>
+                            <div class="result-item">
+                                <label>Verification Date</label>
+                                <p id="verificationDate">Today</p>
+                            </div>
+                        </div>
+                        <button class="btn btn-primary" style="width: 100%;">
+                            <i class="fas fa-download"></i> Download Report
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Benefits Section -->
+    <section class="benefits" id="benefits">
+        <div class="container">
+            <h2 class="section-title">Why Choose DocCheck Pro?</h2>
+            
+            <div class="benefits-grid">
+                <div class="benefit-item">
+                    <div class="benefit-icon">
+                        <i class="fas fa-hourglass-end"></i>
+                    </div>
+                    <h3>Save Hiring Time</h3>
+                    <p>Verify certificates in seconds, not days. Speed up your hiring process and focus on finding the best talent.</p>
+                </div>
+
+                <div class="benefit-item">
+                    <div class="benefit-icon">
+                        <i class="fas fa-exclamation-triangle"></i>
+                    </div>
+                    <h3>Reduce Fraud Risk</h3>
+                    <p>Catch fake credentials before they enter your organization and protect your company's reputation.</p>
+                </div>
+
+                <div class="benefit-item">
+                    <div class="benefit-icon">
+                        <i class="fas fa-heart"></i>
+                    </div>
+                    <h3>Increase Trust in Hiring</h3>
+                    <p>Build confidence in your hiring decisions with transparent, verifiable credential validation.</p>
+                </div>
+
+                <div class="benefit-item">
+                    <div class="benefit-icon">
+                        <i class="fas fa-smile"></i>
+                    </div>
+                    <h3>Easy & Fast Process</h3>
+                    <p>Our user-friendly interface makes verification simple for everyone, no technical expertise needed.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Dashboard Preview Section -->
+    <section class="dashboard-preview">
+        <div class="container">
+            <h2 class="section-title">Enterprise Dashboard</h2>
+            <p class="section-subtitle">Manage all your verifications in one powerful platform</p>
+            
+            <div class="dashboard-container">
+                <div class="dashboard-card">
+                    <div class="dashboard-header">
+                        <div class="dashboard-tabs">
+                            <div class="tab active">Overview</div>
+                            <div class="tab">Verifications</div>
+                            <div class="tab">Reports</div>
+                            <div class="tab">Settings</div>
+                        </div>
+                    </div>
+                    <div class="dashboard-content">
+                        <div class="dashboard-stats">
+                            <div class="dashboard-stat">
+                                <i class="fas fa-check-circle"></i>
+                                <h4>245</h4>
+                                <p>Total Verified</p>
+                            </div>
+                            <div class="dashboard-stat">
+                                <i class="fas fa-exclamation-circle"></i>
+                                <h4>12</h4>
+                                <p>Suspicious Found</p>
+                            </div>
+                            <div class="dashboard-stat">
+                                <i class="fas fa-ban"></i>
+                                <h4>3</h4>
+                                <p>Fraud Detected</p>
+                            </div>
+                            <div class="dashboard-stat">
+                                <i class="fas fa-clock"></i>
+                                <h4>2.3s</h4>
+                                <p>Avg Verification Time</p>
+                            </div>
+                        </div>
+                        <div class="dashboard-table">
+                            <table>
+                                <thead>
+                                    <tr>
+                                        <th>Certificate ID</th>
+                                        <th>Status</th>
+                                        <th>Score</th>
+                                        <th>Date</th>
+                                    </tr>
+                                </thead>
+                                <tbody>
+                                    <tr>
+                                        <td>CERT-2024-001</td>
+                                        <td><span class="status verified">Verified</span></td>
+                                        <td><span class="score">99%</span></td>
+                                        <td>Mar 20, 2026</td>
+                                    </tr>
+                                    <tr>
+                                        <td>CERT-2024-002</td>
+                                        <td><span class="status suspicious">Suspicious</span></td>
+                                        <td><span class="score">62%</span></td>
+                                        <td>Mar 19, 2026</td>
+                                    </tr>
+                                    <tr>
+                                        <td>CERT-2024-003</td>
+                                        <td><span class="status verified">Verified</span></td>
+                                        <td><span class="score">98%</span></td>
+                                        <td>Mar 18, 2026</td>
+                                    </tr>
+                                    <tr>
+                                        <td>CERT-2024-004</td>
+                                        <td><span class="status fake">Fake</span></td>
+                                        <td><span class="score">15%</span></td>
+                                        <td>Mar 17, 2026</td>
+                                    </tr>
+                                </tbody>
+                            </table>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Pricing Section -->
+    <section class="pricing" id="pricing">
+        <div class="container">
+            <h2 class="section-title">Simple, Transparent Pricing</h2>
+            <p class="section-subtitle">Choose the perfect plan for your needs</p>
+
+            <div class="pricing-grid">
+                <div class="pricing-card">
+                    <div class="pricing-badge">Popular</div>
+                    <h3>Free Trial</h3>
+                    <div class="price">
+                        <span class="currency">$</span>
+                        <span class="amount">0</span>
+                        <span class="period">/month</span>
+                    </div>
+                    <p class="price-description">Perfect to get started</p>
+                    <ul class="features-list">
+                        <li><i class="fas fa-check"></i> 5 Verifications/month</li>
+                        <li><i class="fas fa-check"></i> Basic reports</li>
+                        <li><i class="fas fa-check"></i> Email support</li>
+                        <li><i class="fas fa-times"></i> API access</li>
+                        <li><i class="fas fa-times"></i> Bulk verification</li>
+                    </ul>
+                    <button class="btn btn-outline">Get Started</button>
+                </div>
+
+                <div class="pricing-card featured">
+                    <div class="pricing-badge featured-badge">Best Value</div>
+                    <h3>Professional</h3>
+                    <div class="price">
+                        <span class="currency">$</span>
+                        <span class="amount">99</span>
+                        <span class="period">/month</span>
+                    </div>
+                    <p class="price-description">For growing companies</p>
+                    <ul class="features-list">
+                        <li><i class="fas fa-check"></i> 500 Verifications/month</li>
+                        <li><i class="fas fa-check"></i> Advanced reports</li>
+                        <li><i class="fas fa-check"></i> Priority support</li>
+                        <li><i class="fas fa-check"></i> API access</li>
+                        <li><i class="fas fa-times"></i> Bulk verification</li>
+                    </ul>
+                    <button class="btn btn-primary">Start Free Trial</button>
+                </div>
+
+                <div class="pricing-card">
+                    <h3>Enterprise</h3>
+                    <div class="price">
+                        <span class="currency">$</span>
+                        <span class="amount">Custom</span>
+                    </div>
+                    <p class="price-description">For large organizations</p>
+                    <ul class="features-list">
+                        <li><i class="fas fa-check"></i> Unlimited verifications</li>
+                        <li><i class="fas fa-check"></i> Custom reports</li>
+                        <li><i class="fas fa-check"></i> 24/7 dedicated support</li>
+                        <li><i class="fas fa-check"></i> Full API access</li>
+                        <li><i class="fas fa-check"></i> Bulk verification</li>
+                    </ul>
+                    <button class="btn btn-outline">Contact Sales</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section class="testimonials" id="testimonials">
+        <div class="container">
+            <h2 class="section-title">What Our Clients Say</h2>
+            <p class="section-subtitle">Trusted by HR professionals and companies worldwide</p>
+
+            <div class="testimonials-grid">
+                <div class="testimonial-card">
+                    <div class="stars">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                    </div>
+                    <p class="testimonial-text">"DocCheck Pro has been a game-changer for our hiring process. We've caught 3 fake credentials that would have slipped through otherwise. Highly recommended!"</p>
+                    <div class="testimonial-author">
+                        <div class="author-avatar">
+                            <i class="fas fa-user-circle"></i>
+                        </div>
+                        <div class="author-info">
+                            <h4>Sarah Johnson</h4>
+                            <p>HR Director, TechCorp Inc.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="testimonial-card">
+                    <div class="stars">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                    </div>
+                    <p class="testimonial-text">"The API integration was seamless, and the verification results are incredibly accurate. Our recruitment team saves hours every week using DocCheck Pro."</p>
+                    <div class="testimonial-author">
+                        <div class="author-avatar">
+                            <i class="fas fa-user-circle"></i>
+                        </div>
+                        <div class="author-info">
+                            <h4>Michael Chen</h4>
+                            <p>Recruitment Manager, Global Solutions</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="testimonial-card">
+                    <div class="stars">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                    </div>
+                    <p class="testimonial-text">"Outstanding customer support and a truly innovative product. DocCheck Pro has helped us maintain the integrity of our talent pipeline."</p>
+                    <div class="testimonial-author">
+                        <div class="author-avatar">
+                            <i class="fas fa-user-circle"></i>
+                        </div>
+                        <div class="author-info">
+                            <h4>Emily Rodriguez</h4>
+                            <p>Head of Talent, Financial Services Group</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="cta-section">
+        <div class="container">
+            <div class="cta-content">
+                <h2>Start Verifying Certificates Today</h2>
+                <p>Join 500+ companies that trust DocCheck Pro to protect their hiring process</p>
+                <div class="cta-buttons">
+                    <button class="btn btn-primary btn-lg">
+                        <i class="fas fa-check-circle"></i> Get Started Free
+                    </button>
+                    <button class="btn btn-outline btn-lg">
+                        <i class="fas fa-phone"></i> Schedule Demo
+                    </button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h4>DocCheck Pro</h4>
+                    <p>AI-powered certificate verification platform trusted by companies worldwide.</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-linkedin"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-facebook"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                    </div>
+                </div>
+
+                <div class="footer-section">
+                    <h4>Product</h4>
+                    <ul>
+                        <li><a href="#features">Features</a></li>
+                        <li><a href="#pricing">Pricing</a></li>
+                        <li><a href="#how-it-works">How It Works</a></li>
+                        <li><a href="#">API Documentation</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-section">
+                    <h4>Company</h4>
+                    <ul>
+                        <li><a href="#">About Us</a></li>
+                        <li><a href="#">Blog</a></li>
+                        <li><a href="#">Careers</a></li>
+                        <li><a href="#">Contact</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-section">
+                    <h4>Legal</h4>
+                    <ul>
+                        <li><a href="#">Privacy Policy</a></li>
+                        <li><a href="#">Terms of Service</a></li>
+                        <li><a href="#">Cookie Policy</a></li>
+                        <li><a href="#">Security</a></li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p>&copy; 2026 DocCheck Pro. All rights reserved.</p>
+                <p>Securing the future of hiring, one certificate at a time.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
